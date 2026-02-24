@@ -1,0 +1,26 @@
+Employee Name,Manager Name,Direct Reports,Total Reports,Reportin Hierarchy
+Bill Lumbergh,,3,24,Bill Lumbergh
+Bob Slydell,Bill Lumbergh,0,0,Bill Lumbergh > Bob Slydell
+Bob Porter,Bill Lumbergh,0,0,Bill Lumbergh > Bob Porter
+Linda M. Grayson,Bill Lumbergh,4,21,Bill Lumbergh > Linda M. Grayson
+Dom Portwood,Linda M. Grayson,3,8,Bill Lumbergh > Linda M. Grayson > Dom Portwood
+Wendy L. Hargrove,Linda M. Grayson,3,3,Bill Lumbergh > Linda M. Grayson > Wendy L. Hargrove
+Tom Smykowski,Linda M. Grayson,2,3,Bill Lumbergh > Linda M. Grayson > Tom Smykowski
+Nathan R. Ross,Linda M. Grayson,1,3,Bill Lumbergh > Linda M. Grayson > Nathan R. Ross
+Peter Gibbons,Dom Portwood,1,1,Bill Lumbergh > Linda M. Grayson > Dom Portwood > Peter Gibbons
+Cheryl T. Ackerman,Peter Gibbons,0,0,Bill Lumbergh > Linda M. Grayson > Dom Portwood > Peter Gibbons > Cheryl T. Ackerman
+Samir Nagheenanajar,Dom Portwood,1,1,Bill Lumbergh > Linda M. Grayson > Dom Portwood > Samir Nagheenanajar
+Michael Bolton,Samir Nagheenanajar,0,0,Bill Lumbergh > Linda M. Grayson > Dom Portwood > Samir Nagheenanajar > Michael Bolton
+Nathan C. Carter,Dom Portwood,3,3,Bill Lumbergh > Linda M. Grayson > Dom Portwood > Nathan C. Carter
+Lydia Bennett,Nathan C. Carter,0,0,Bill Lumbergh > Linda M. Grayson > Dom Portwood > Nathan C. Carter > Lydia Bennett
+Greg S. Torres,Nathan C. Carter,0,0,Bill Lumbergh > Linda M. Grayson > Dom Portwood > Nathan C. Carter > Greg S. Torres
+Alice L. Munroe,Nathan C. Carter,0,0,Bill Lumbergh > Linda M. Grayson > Dom Portwood > Nathan C. Carter > Alice L. Munroe
+Peggy Carlson,Wendy L. Hargrove,0,0,Bill Lumbergh > Linda M. Grayson > Wendy L. Hargrove > Peggy Carlson
+Anne Martinez,Wendy L. Hargrove,0,0,Bill Lumbergh > Linda M. Grayson > Wendy L. Hargrove > Anne Martinez
+Fred Wilkinson,Wendy L. Hargrove,0,0,Bill Lumbergh > Linda M. Grayson > Wendy L. Hargrove > Fred Wilkinson
+Derek P. Phillips,Tom Smykowski,1,1,Bill Lumbergh > Linda M. Grayson > Tom Smykowski > Derek P. Phillips
+Sarah J. Greene,Derek P. Phillips,0,0,Bill Lumbergh > Linda M. Grayson > Tom Smykowski > Derek P. Phillips > Sarah J. Greene
+Alan B. Peterson,Nathan R. Ross,2,2,Bill Lumbergh > Linda M. Grayson > Nathan R. Ross > Alan B. Peterson
+Maria D. Sanchez,Alan B. Peterson,0,0,Bill Lumbergh > Linda M. Grayson > Nathan R. Ross > Alan B. Peterson > Maria D. Sanchez
+Bobbie K. Jenkins,Alan B. Peterson,0,0,Bill Lumbergh > Linda M. Grayson > Nathan R. Ross > Alan B. Peterson > Bobbie K. Jenkins
+Milton Waddams,Tom Smykowski,0,0,Bill Lumbergh > Linda M. Grayson > Tom Smykowski > Milton Waddams
